@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Name: Ali Khan | Reg No: 241001 | Date: 31-12-2026
+       Description: Task 4 - shopping cart for my e-commerce project -->
+  <meta charset="UTF-8">
+  <title>Tech Store - Cart (Ali Khan)</title>
+  <link rel="stylesheet" href="css/lab13.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+  <header><h1>Tech Store – Ali Khan</h1>
+    <span class="cart-icon">Cart <span id="count" class="badge">0</span></span></header>
+  <div class="layout">
+    <section id="products" class="grid"></section>
+    <aside class="cart">
+      <h3>Your Cart</h3>
+      <table><thead><tr><th>Item</th><th>Qty</th><th>Amount</th><th></th></tr></thead>
+        <tbody id="cartBody"></tbody></table>
+      <p id="empty">Your cart is empty.</p>
+      <h3>Total: <span id="total">Rs. 0</span></h3>
+      <button id="checkout">Checkout</button> <button id="clear" class="grey">Empty cart</button>
+    </aside>
+  </div>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

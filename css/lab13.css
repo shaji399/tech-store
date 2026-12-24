@@ -1,0 +1,11 @@
+/* lab13.css - shared look for the task pages */
+body { font-family: Arial, sans-serif; background: #f4f7fb; color: #222; margin: 0; transition: background 0.3s; }
+header { background: #1f4e79; color: white; padding: 12px 25px; display: flex; justify-content: space-between; align-items: center; }
+header h1 { margin: 0; font-size: 21px; }
+.box { background: white; max-width: 640px; margin: 20px auto; padding: 20px 25px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+input, select { padding: 7px; border: 1px solid #aaa; border-radius: 4px; }
+button { background: #1f4e79; color: white; border: none; padding: 7px 14px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #2e75b6; }
+body.dark { background: #121212; color: #eee; }
+body.dark .box { background: #1e1e1e; box-shadow: none; border: 1px solid #333; }
+body.dark header { background: #000; }

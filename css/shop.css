@@ -1,0 +1,16 @@
+/* shop.css - Task 4 */
+.layout { display: flex; gap: 20px; padding: 20px; align-items: flex-start; }
+.grid { flex: 2; display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.product { background: white; border-radius: 8px; padding: 10px; text-align: center;
+           box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+.product img { width: 100%; border-radius: 6px; }
+.product h4 { margin: 8px 0 4px; }
+.price { color: #198754; font-weight: bold; }
+.cart { flex: 1; background: white; padding: 15px; border-radius: 8px; position: sticky; top: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+.cart table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.cart td, .cart th { padding: 5px; border-bottom: 1px solid #eee; text-align: left; }
+.qty button { padding: 2px 8px; }
+.badge { background: #f4b400; color: black; border-radius: 10px; padding: 2px 9px; font-weight: bold; }
+.grey { background: #7f8c8d; }
+.remove { background: #c0392b; padding: 2px 8px; }
