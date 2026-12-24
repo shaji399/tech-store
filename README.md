@@ -18,3 +18,4 @@ CS-181L ICT Lab Project, Fall 2026 – BSCYFS 1-A, Air University
 
 ## Technologies
 HTML5, CSS3, JavaScript, Git and GitHub Pages
+Live website: https://shaji399.github.io/tech-store/
